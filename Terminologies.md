@@ -1,0 +1,23 @@
+
+https://docs.docker.com/storage/storagedriver/
+
+Docker Image
+A Docker image is built up from a series of layers. Each layer represents an instruction in the image’s Dockerfile. Each layer except the very last one is read-only. 
+
+Layer
+This Dockerfile contains four commands, each of which creates a layer.
+
+docker container
+When you create a new container, you add a new writable layer on top of the underlying layers. This layer is often called the “container layer”. 
+
+Dockerfile
+
+Docker Hub vs. customer registry
+
+Docker client
+Docker daemon
+Docker Engine
+
+daemon configuration file (JSON)
+
+
