@@ -17,6 +17,8 @@ Dockerfile, push (docker.io)
 
 (to solve "denied: requested access to the resource is denied")
 
+(added zachtcho as Collaborators, not sure if it matters)
+
 docker tag image-id docker.io/dockerhubusername/dockerhubreponame:mytag
 
 docker login **docker.io**
