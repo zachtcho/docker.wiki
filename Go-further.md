@@ -17,8 +17,8 @@ Dockerfile, push (docker.io)
 
 (to solve "denied: requested access to the resource is denied")
 
-docker tag image-id **docker.io/** dockerhubusername/dockerhubreponame:mytag
+docker tag image-id docker.io/dockerhubusername/dockerhubreponame:mytag
 
 docker login **docker.io**
 
-docker push **docker.io/** dockerhubusername/dockerhubreponame:mytag
+docker push docker.io/dockerhubusername/dockerhubreponame:mytag
