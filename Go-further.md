@@ -13,7 +13,7 @@ docker search, pull, images, run, ps
 
 Dockerfile, push (docker.io)
 
-(in RedHat RHEL 7.6, it access "access.redhat.com" rather than "docker hub"; with the help from Stack Overflow...)
+(in RedHat RHEL 7.6, it access "registry.access.redhat.com" rather than "docker hub"; with the help from Stack Overflow...)
 
 (to solve "denied: requested access to the resource is denied")
 
@@ -24,3 +24,14 @@ docker tag image-id docker.io/dockerhubusername/dockerhubreponame:mytag
 docker login **docker.io**
 
 docker push docker.io/dockerhubusername/dockerhubreponame:mytag
+
+2019/06/20 (Day7 ~ Day10)
+
+Change:
+
+$ docker run -d -p 5000:5000 -v /home/user1/storage:/var/lib/registry --name registry registry:2
+
+To:
+
+$ docker run -d -p 5000:5000 -v /home/user1/storage:/tmp/registry --name registry registry:2
+
