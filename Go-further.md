@@ -35,3 +35,6 @@ To:
 
 $ docker run -d -p 5000:5000 -v /home/user1/storage:/tmp/registry --name registry registry:2
 
+(Day10: the sample Dockerfile to build Docker image from Docker Cloud doesn't work.)
+
+
