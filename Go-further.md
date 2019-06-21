@@ -1,15 +1,15 @@
 
 https://ithelp.ithome.com.tw/users/20103456/ironman/1320
 
-2019/06/16 (Day1 ~ Day3)
+### 2019/06/16 (Day1 ~ Day3)
 
 Namespace, Cgroup of Linux kernel
 
-2019/06/17 (Day4)
+### 2019/06/17 (Day4)
 
 docker search, pull, images, run, ps
 
-2019/06/19 (Day5 ~ Day6)
+### 2019/06/19 (Day5 ~ Day6)
 
 Dockerfile, push (docker.io)
 
@@ -25,7 +25,7 @@ docker login **docker.io**
 
 docker push docker.io/dockerhubusername/dockerhubreponame:mytag
 
-2019/06/20 (Day7 ~ Day10)
+### 2019/06/20 (Day7 ~ Day10)
 
 Change:
 
@@ -37,4 +37,19 @@ $ docker run -d -p 5000:5000 -v /home/user1/storage:/tmp/registry --name registr
 
 (Day10: the sample Dockerfile to build Docker image from Docker Cloud doesn't work.)
 
+### 2019/06/21 (Day11 ~ Day12)
+
+### Reference
+There are several categories under Docker docs (https://docs.docker.com):
+* Guides
+* Produce manuals
+* Glossary
+* Reference
+* Samples
+
+Guides // Get started // Get started with Docker // Part 2: Containers
+
+(Only read, but didn't practice all commands)
+
+### 2019/06 (Day13
 
