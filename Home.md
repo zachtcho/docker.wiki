@@ -54,6 +54,7 @@ References:
 ### To Do
 * Docker CE for MacOS
 * Get started
+(https://docs.docker.com/get-started/, 6 parts, and an overview)
 * RPi
 
 
