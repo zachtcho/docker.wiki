@@ -15,8 +15,8 @@ Dockerfile
 Docker Hub vs. customer registry
 
 Docker client
-Docker daemon
-Docker Engine
+
+Docker daemon (= Docker Engine ?) (refer to https://docs.docker.com/develop/sdk/)
 
 daemon configuration file (JSON)
 
