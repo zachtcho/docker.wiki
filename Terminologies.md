@@ -20,4 +20,4 @@ Docker daemon (= Docker Engine ?) (refer to https://docs.docker.com/develop/sdk/
 
 daemon configuration file (JSON)
 
-
+task: a single container running in a service.
