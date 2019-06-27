@@ -21,3 +21,5 @@ Docker daemon (= Docker Engine ?) (refer to https://docs.docker.com/develop/sdk/
 daemon configuration file (JSON)
 
 task: a single container running in a service.
+
+Multi-container, multi-machine applications are made possible by joining multiple machines into a “Dockerized” cluster called a swarm.
