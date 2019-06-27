@@ -22,4 +22,8 @@ daemon configuration file (JSON)
 
 task: a single container running in a service.
 
-Multi-container, multi-machine applications are made possible by joining multiple machines into a “Dockerized” cluster called a swarm.
+swarm: Multi-container, multi-machine applications are made possible by joining multiple machines into a “Dockerized” cluster called a swarm.
+
+node: The machines in a swarm can be physical or virtual. After joining a swarm, they are referred to as nodes.
+
+swarm manager, (swarm) worker
