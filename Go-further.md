@@ -70,10 +70,13 @@ Guides // Get started // Get started with Docker // Part 3: Services
 
 docker swarm init --advertise-addr 10.162.247.143 (/etc/docker/daemon.json "ive-restore":false)
 
-### 2019/06/27
+### 2019/06/27, 28
 
 Guides // Get started // Get started with Docker // Part 4: Swarms
 
 start docker w/o sudo: add user to dockerroot, rather than docker group
+
+(try: http://ip-addr:4000 as docker-compose.yml specified 4000:80)
+
 
 
