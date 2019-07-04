@@ -78,5 +78,7 @@ start docker w/o sudo: add user to dockerroot, rather than docker group
 
 (try: http://ip-addr:4000 as docker-compose.yml specified 4000:80)
 
+### 2019/07/04
 
+Guides // Get started // Get started with Docker // Part 5: Stacks
 
