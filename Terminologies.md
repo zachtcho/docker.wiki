@@ -27,3 +27,5 @@ swarm: Multi-container, multi-machine applications are made possible by joining 
 node: The machines in a swarm can be physical or virtual. After joining a swarm, they are referred to as nodes.
 
 swarm manager, (swarm) worker
+
+stack:  stack is a group of interrelated services that share dependencies, and can be orchestrated and scaled together. A single stack is capable of defining and coordinating the functionality of an entire application (though very complex applications may want to use multiple stacks).
