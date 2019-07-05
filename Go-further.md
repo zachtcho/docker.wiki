@@ -82,3 +82,6 @@ start docker w/o sudo: add user to dockerroot, rather than docker group
 
 Guides // Get started // Get started with Docker // Part 5: Stacks
 
+### 2019/07/05
+
+Guides // Get started // Docker Overview
