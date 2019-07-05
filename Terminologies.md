@@ -18,6 +18,8 @@ Docker client
 
 Docker daemon (= Docker Engine ?) (refer to https://docs.docker.com/develop/sdk/)
 
+==> no, Docker Engine contains, daemon, Restful API, and CLI
+
 daemon configuration file (JSON)
 
 task: a single container running in a service.
