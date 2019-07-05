@@ -85,3 +85,8 @@ Guides // Get started // Get started with Docker // Part 5: Stacks
 ### 2019/07/05
 
 Guides // Get started // Docker Overview
+
+review Guides // Get started
+
+problem of persist data of myvm1
+
